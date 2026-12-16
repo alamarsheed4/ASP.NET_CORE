@@ -36,3 +36,4 @@
 /Users/arsheedalam/Documents/ASP.NET_CORE/AspNetCoreProjects/MyFirstWebApi/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll
 /Users/arsheedalam/Documents/ASP.NET_CORE/AspNetCoreProjects/MyFirstWebApi/bin/Debug/net10.0/Scalar.AspNetCore.dll
 /Users/arsheedalam/Documents/ASP.NET_CORE/AspNetCoreProjects/MyFirstWebApi/obj/Debug/net10.0/MyFirstWebApi.sourcelink.json
+/Users/arsheedalam/Documents/ASP.NET_CORE/AspNetCoreProjects/MyFirstWebApi/bin/Debug/net10.0/MyFirstWebApi.staticwebassets.runtime.json
