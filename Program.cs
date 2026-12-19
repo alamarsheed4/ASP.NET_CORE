@@ -64,6 +64,12 @@ app.MapGet("/html", ()=>
   return Results.Content(htmlContent, "text/html");
 });
 
+//Return Record
+app.MapPost("/createRecord", () =>
+{
+  return "Record Created Successfully";
+} );
+
 //Return html content with CSS
 
 //https://localhost:5040/htmlWithCSS
@@ -107,5 +113,65 @@ app.MapGet("/image", () =>
   return Results.File(imageBytes, "image/jpeg");
 });
 
+app.MapPost("/createEmployee", (Employee employee) =>
+{
+  return $"you have successfully created Employee Record with Id: {employee.Id} && Name: {employee.Name}";
+});
+//assuming i am updating the employee id whose is 1
+app.MapPut("UpdateEmployee/{id}", (Employee employee)=>
+{
+  return $"You have updated Employee Successfully . so employee details are now {employee.Name} ,{employee.Email} , {employee.Salary} , {employee.Location}";
+
+});
+
+//Arsheed , arsheed.muz@gmail.com
+app.MapPatch("PatchEmployee/{id}/{name}/{mail}", (int id, string name, string mail )=>
+{
+  //datbase data
+  List<Employee> employees = new List<Employee>
+  {
+    new Employee {Id = 1, Name = "Robert", Email = "robert@gmail.com", Location = "Bangalore", Salary = 3432323},
+    new Employee {Id = 2, Name = "Sammy", Email = "sammy@gmail.com", Location = "Hyderabad", Salary = 4533334},
+  };
+
+  Employee firstEmployee = employees.First(x => x.Id == id); //Robert
+  firstEmployee.Name = name;
+  firstEmployee.Email = mail;
+
+  return $"You have updated Employee Successfully . so employee details are now {firstEmployee.Name}, {firstEmployee.Email}";
+});
+
+//Arsheed . arsheed.muz@gmail.com
+app.MapDelete("deleteEmployee/{location}", (string location )=>
+{
+  //Default datbase data
+  List<Employee> employees = new List<Employee>
+  {
+    new Employee {Id = 1, Name = "Robert", Email = "robert@gmail.com", Location = "Bangalore", Salary = 3432323},
+    new Employee {Id = 2, Name = "Sammy", Email = "sammy@gmail.com", Location = "Hyderabad", Salary = 4533334},
+  };
+
+  // Learn IEnumerable 
+
+  List<Employee> employees1 = employees.Where(x => x.Location == location).ToList(); //"JOHN
+
+  // here DB operations will be here.
+  return employees1;
+
+});
 
 app.Run();
+
+class Employee
+{
+  public int? Id{get; set;}
+
+  public string? Name {get; set;}
+
+  public string? Email{get; set;}
+
+  public string? Location{get; set;}
+
+  public int? Salary{get; set;}
+
+}
