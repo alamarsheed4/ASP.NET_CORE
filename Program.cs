@@ -1,11 +1,19 @@
 //webApplication.CreateBuilder(args).Build().Run(); you can also do that..
 using Scalar.AspNetCore;
 
+
 var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddControllers();
 
 builder.Services.AddOpenApi();  // create document
 
 builder.Services.AddEndpointsApiExplorer(); // desc endpoints
+
+//temp
+
+
+//
 
 var app = builder.Build();
 
@@ -36,11 +44,11 @@ app.MapGet("/", () => "Api is Running at Port 5040!!");
 app.MapGet("/FirstRecord", () => "My First Record is - Arsheed Alam!!");
 
 
-//https://localhost:5040/FirstRecord/Arsheed
-app.MapGet("FirstRecord/{customername}", (string customername)=>
-{
-  return $"My First Customer Name is : {customername}";
-});
+// //https://localhost:5040/FirstRecord/Arsheed
+// app.MapGet("FirstRecord/{customername}", (string customername)=>
+// {
+//   return $"My First Customer Name is : {customername}";
+// });
 
 //Addition
 app.MapGet("/add/{a:int}/{b:int}", (int a, int b)=>
@@ -160,9 +168,11 @@ app.MapDelete("deleteEmployee/{location}", (string location )=>
 
 });
 
+app.MapControllers();
+
 app.Run();
 
-class Employee
+public class Employee
 {
   public int? Id{get; set;}
 
