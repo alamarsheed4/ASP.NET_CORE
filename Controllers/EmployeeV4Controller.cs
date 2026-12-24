@@ -74,7 +74,7 @@ namespace Step1.StatusCodes
         [HttpPatch]
         [Route("PatchEmployee/{id}")]
         public IActionResult PatchEmployee(
-   int id, [FromBody] Employee employee)
+        int id, [FromBody] Employee employee)
         {
             if (employee.Name == "")
             {
