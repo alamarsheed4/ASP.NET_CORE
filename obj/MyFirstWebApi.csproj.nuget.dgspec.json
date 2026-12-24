@@ -1,25 +1,31 @@
 {
   "format": 1,
   "restore": {
-    "/Users/arsheedalam/Documents/ASP.NET_CORE/AspNetCoreProjects/MyFirstWebApi/MyFirstWebApi.csproj": {}
+    "C:\\Users\\Hp\\source\\repos\\alamarsheed4\\ASP.NET_CORE\\MyFirstWebApi.csproj": {}
   },
   "projects": {
-    "/Users/arsheedalam/Documents/ASP.NET_CORE/AspNetCoreProjects/MyFirstWebApi/MyFirstWebApi.csproj": {
+    "C:\\Users\\Hp\\source\\repos\\alamarsheed4\\ASP.NET_CORE\\MyFirstWebApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/arsheedalam/Documents/ASP.NET_CORE/AspNetCoreProjects/MyFirstWebApi/MyFirstWebApi.csproj",
+        "projectUniqueName": "C:\\Users\\Hp\\source\\repos\\alamarsheed4\\ASP.NET_CORE\\MyFirstWebApi.csproj",
         "projectName": "MyFirstWebApi",
-        "projectPath": "/Users/arsheedalam/Documents/ASP.NET_CORE/AspNetCoreProjects/MyFirstWebApi/MyFirstWebApi.csproj",
-        "packagesPath": "/Users/arsheedalam/.nuget/packages/",
-        "outputPath": "/Users/arsheedalam/Documents/ASP.NET_CORE/AspNetCoreProjects/MyFirstWebApi/obj/",
+        "projectPath": "C:\\Users\\Hp\\source\\repos\\alamarsheed4\\ASP.NET_CORE\\MyFirstWebApi.csproj",
+        "packagesPath": "C:\\Users\\Hp\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Hp\\source\\repos\\alamarsheed4\\ASP.NET_CORE\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "/Users/arsheedalam/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\Hp\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -39,7 +45,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
@@ -78,7 +84,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/Users/arsheedalam/Library/Application Support/dotnetup/dotnet/sdk/10.0.405/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

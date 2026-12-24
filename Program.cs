@@ -152,16 +152,17 @@ app.MapPatch("PatchEmployee/{id}/{name}/{mail}", (int id, string name, string ma
 //Arsheed . arsheed.muz@gmail.com
 app.MapDelete("deleteEmployee/{location}", (string location )=>
 {
-  //Default datbase data
+  //  Default database data
   List<Employee> employees = new List<Employee>
   {
     new Employee {Id = 1, Name = "Robert", Email = "robert@gmail.com", Location = "Bangalore", Salary = 3432323},
     new Employee {Id = 2, Name = "Sammy", Email = "sammy@gmail.com", Location = "Hyderabad", Salary = 4533334},
+    new Employee {Id = 3, Name = "John", Email = "john@gmail.com", Location = "Delhi", Salary = 54356435},
   };
 
-  // Learn IEnumerable 
+    // Learn IEnumerable 
 
-  List<Employee> employees1 = employees.Where(x => x.Location == location).ToList(); //"JOHN
+    List<Employee> employees1 = employees.Where(x => x.Location == location).ToList(); //"JOHN
 
   // here DB operations will be here.
   return employees1;

@@ -4,9 +4,9 @@ namespace Step1
 {
     [ApiController]
     [Route("api/[Controller]")]
-    public class EmployeeController : ControllerBase
+    public class EmployeeV1Controller : ControllerBase
     {
-        public EmployeeController()
+        public EmployeeV1Controller()
         {
             
         }
@@ -54,9 +54,10 @@ namespace Step1
         {
             return new List<Employee>
             {
-                 new Employee {Id = 1, Name = "Robert", Email = "robert@gmail.com", Location = "Bangalore", Salary = 3432323},
-                 new Employee {Id = 2, Name = "Sammy", Email = "sammy@gmail.com", Location = "Hyderabad", Salary = 4533334},
- 
+                 new Employee {Id = 1, Name = "Danish", Email = "danish@gmail.com", Location = "Bangalore", Salary = 3432323},
+                 new Employee {Id = 2, Name = "Manpreet", Email = "manpreet@gmail.com", Location = "Hyderabad", Salary = 4533334},
+                 new Employee {Id = 3, Name = "Rohan", Email = "rohan@gmail.com", Location = "Delhi", Salary = 5343564},
+                // new Employee {Id = 4, Name = "John", Email = "john1@gmail.com", Location = "Mumbai", Salary = 5343564},
             };
         }
 
